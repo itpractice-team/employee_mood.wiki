@@ -1,4 +1,4 @@
-Заполняем информацию о своей доступности, изучаем план работ и проведения лекций, анализируем фич-лист в Google таблице - https://docs.google.com/spreadsheets/d/1HSZs2FwodQiUQBe6UouwPnswCzu-MW76tsjiF7oVS8Q/edit?usp=sharing 
+Заполняем информацию о своей доступности, изучаем план работ и проведения лекций, анализируем фич-лист в **Google таблице** - https://docs.google.com/spreadsheets/d/1HSZs2FwodQiUQBe6UouwPnswCzu-MW76tsjiF7oVS8Q/edit?usp=sharing 
 
 **Доска Миро**  (пароль 12341234) - https://miro.com/app/board/uXjVMOqffLc=/
 
